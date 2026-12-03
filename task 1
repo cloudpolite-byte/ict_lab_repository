@@ -1,0 +1,4 @@
+mkdir ict-git-lab
+cd ict-git-lab
+git init
+git status
